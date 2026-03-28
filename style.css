@@ -54,7 +54,7 @@
 
 body {
     margin: 0;
-    font-family: var(--font-m); /* FIXED */
+    font-family: var(--font-m); 
     background-color:var(--bg);
     color: var(--text);
     letter-spacing: 0.03em;
@@ -81,7 +81,7 @@ body {
 .nav_element_left {
     font-size: 20px;
     font-weight:200px;
-    color: var(--accent2); /* FIXED */
+    color: var(--accent2); 
     padding-left:0;
 }
 
@@ -97,7 +97,7 @@ body {
 
 .nav_element {
     text-decoration: none;
-    color: var(--text2); /* FIXED */
+    color: var(--text2); 
     font-size: 18px;
     font-family:var(--font-m);
     transition: 0.3s;
@@ -215,7 +215,7 @@ body {
 
 .c-link {
   background: var(--bg2);
-  border: 1px solid var(--border); /* FIXED */
+  border: 1px solid var(--border); 
   color: var(--text);
   font-family: var(--font-m);
   font-size: 0.85rem;
@@ -243,7 +243,7 @@ body {
 .c-form input,
 .c-form textarea {
   background: var(--bg2);
-  border: 1px solid var(--border); /* FIXED */
+  border: 1px solid var(--border); 
   color: var(--text);
   font-family: var(--font-m);
   font-size: 0.85rem;
@@ -395,8 +395,6 @@ body {
 
 .timeline-item.active .dot {
   background: var(--accent1);
-  box-shadow: 0 0 10px var(--accent1),
-              0 0 20px rgba(249, 74, 226, 0.6);
 }
 
 .dot {
@@ -476,4 +474,30 @@ body {
   color: var(--text2);
   line-height: 1.7;
   font-size: 0.95rem;
+}
+
+
+/*------------------------------------LAYOUT CHANGES-----------------------*/
+
+/*making changes in about section, if I decrease the screen width it will stack column wise*/
+
+@media (max-width: 768px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/*current layout for contact is side by side now I am stacking it vertically in a column*/
+
+@media (max-width: 768px) {
+  .contact-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .c-info,
+  .c-form {
+    width: 100%;
+  }
 }
