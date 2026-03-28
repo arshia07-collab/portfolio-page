@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="navbar">
+        <div class="nav_element_left">.arshia07</div>
+        <div class="nav_links">
+            <a href="home.html" class="nav_element">Home</a>
+            <a href="about.html" class="nav_element">About</a>
+            <a href="#" class="nav_element">Contact</a>
+            <a href="#" class="nav_element">Project</a>
+            <button id="themeToggle" class="nav_element">Theme</button>
+        </div>
+    </div>
+</header>
+
+<main>
+<div class="contact-overall">    
+<h1 class="sec-title">./contact</h1>
+
+<section class="contact-section">
+
+    <div class="c-info">
+        <p class="c-random">You made it this far… might as well say hi :) </p>
+        <a class="c-link" href="mailto:arshia.aggarwal@students.iiit.ac.in"><span>✉</span> arshia.aggarwal@students.iiit.ac.in</a>
+        <a class="c-link" href="https://github.com/arshia07-collab"><span>⌥</span> github.com/arshia07-collab</a>
+        <a class="c-link" href="#"><span>◈</span> linkedin.com/in/ArshiaAggarwal</a>
+    </div>
+
+   
+    <form class="c-form" id="contactForm" novalidate>
+
+    <input type="text" id="name" placeholder="name_" required>
+    <span class="error"></span>
+
+    <input type="email" id="email" placeholder="email_" required>
+    <span class="error"></span>
+
+    <textarea id="message" rows="4" placeholder="message_" required></textarea>
+    <span class="error"></span>
+
+    <button type="submit" class="c-btn">./send ▸</button>
+
+    <p id="formMsg"></p>
+
+    </form>
+
+</section>
+</div>
+
+</main>
+<script src="script_contact.js"></script>
+<script src="script_darklight.js"></script>
+</body>
+</html>
