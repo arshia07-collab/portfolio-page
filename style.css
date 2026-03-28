@@ -410,3 +410,55 @@ body {
 .timeline-item:hover .content {
   border-color: var(--accent1);
 }
+
+
+
+/*------------------------------------PROJECT------------------------------*/
+
+/* ---------------- PROJECTS PAGE ---------------- */
+
+.projects-section {
+  min-height: 100vh;
+  padding: 120px 10%;
+}
+
+.projects-title {
+  color: var(--accent2);
+  font-family: var(--font-d);
+  margin-bottom: 40px;
+  font-size: 40px;
+}
+
+.projects-flex {
+  display: flex;
+  gap: 30px;
+  flex-direction: column;
+  justify-content: space-between;
+  
+}
+
+.project-card {
+  min-width: 280px;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  padding: 25px;
+  border-radius: 12px;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent1);
+}
+
+.project-card h2 {
+  color: var(--accent1);
+  font-family: var(--font-d);
+  margin-bottom: 15px;
+}
+
+.project-card p {
+  color: var(--text2);
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
