@@ -426,7 +426,7 @@ body {
   color: var(--accent2);
   font-family: var(--font-d);
   margin-bottom: 40px;
-  font-size: 40px;
+  font-size: 50px;
 }
 
 .projects-flex {
@@ -446,14 +446,19 @@ body {
   background: var(--bg2);
   border: 1px solid var(--border);
   padding: 25px;
+  font-size: 15px;
   border-radius: 12px;
   transition: transform 0.3s ease, border-color 0.3s ease;
 }
 
 .projects-ques {
-  color: var(--accent1);
-  font-family: var(--font-m);
-  margin-bottom: 6px;
+  color: var(--accent2);
+  font-family: var(--font-d);
+  font-size: 20px;
+  margin-top: 18px;
+  margin-bottom: 8px;
+  border-left: 3px solid var(--accent1);
+  padding-left: 10px;
 }
 
 .project-card:hover {

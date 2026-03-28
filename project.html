@@ -16,8 +16,7 @@
       <a href="about.html" class="nav_element">About</a>
       <a href="contact.html" class="nav_element">Contact</a>
       <a href="project.html" class="nav_element">Project</a>
-       <button id="themeToggle" class="nav_element">Theme</button>
-
+      <button id="themeToggle" class="nav_element">Theme</button>
     </div>
   </div>
 </header>
@@ -30,59 +29,106 @@
 
       <article class="project-card">
         <h2>C-Unplugged — Music Library App</h2>
-        <p>
-            <div class="projects-ques">What it does</div>
-        A command-line music app written in C. You can browse songs loaded from a file, create albums, and build a playlist. The playlist loops — after the last song it goes back to the first. Albums are saved to a file so they stay even after you close the program.
-        <div class="projects-ques">Why I built it</div>
-        It was a coursework assignment. The goal was to practice C and linked lists. The whole app runs on linked lists — the song library, albums and playlist are all separate linked lists.
-        <div class="projects-ques">Hardest part</div>
-        The playlist. I used a doubly linked list so you can go forward and backward through songs. Making it loop correctly — last song wraps to first, first wraps to last — took a few tries to get right.
-        <div class="projects-ques">What I'd do differently</div>
 
-        Add a search feature instead of scrolling through all songs
-        Use CSV instead of the pipe format I used for saving data
+        <div class="projects-ques">What it does</div>
+        <p>
+          A command-line music app written in C. You can browse songs loaded from a file,
+          create albums, and build a playlist. The playlist loops — after the last song
+          it goes back to the first. Albums are saved to a file so they stay even after
+          you close the program.
+        </p>
+
+        <div class="projects-ques">Why I built it</div>
+        <p>
+          It was a coursework assignment. The goal was to practice C and linked lists.
+          The whole app runs on linked lists — the song library, albums and playlist
+          are all separate linked lists.
+        </p>
+
+        <div class="projects-ques">Hardest part</div>
+        <p>
+          The playlist. I used a doubly linked list so you can go forward and backward
+          through songs. Making it loop correctly — last song wraps to first, first wraps
+          to last — took a few tries to get right.
+        </p>
+
+        <div class="projects-ques">What I'd do differently</div>
+        <p>
+          Add a search feature instead of scrolling through all songs. Use CSV instead
+          of the pipe format I used for saving data.
         </p>
       </article>
 
       <article class="project-card">
         <h2>Student Record Management System</h2>
-        <p>
+
         <div class="projects-ques">What it does</div>
-        A C program that manages student records from the terminal. You can add a student with their name, roll number and marks, and it calculates the grade automatically. You can also update, delete, search by roll number, sort by marks and see the class average. Everything saves to a file and loads back next time you run it.
+        <p>
+          A C program that manages student records from the terminal. You can add a
+          student with their name, roll number and marks, and it calculates the grade
+          automatically. You can also update, delete, search by roll number, sort by
+          marks and see the class average. Everything saves to a file and loads back
+          next time you run it.
+        </p>
+
         <div class="projects-ques">Why I built it</div>
-        To practice linked lists and file handling in C. I kept it simple on purpose and focused on getting the basics right — adding, deleting, updating and saving.
+        <p>
+          To practice linked lists and file handling in C. I kept it simple on purpose
+          and focused on getting the basics right — adding, deleting, updating and saving.
+        </p>
+
         <div class="projects-ques">Hardest part</div>
-        Sorting the linked list. I used bubble sort but swapped the data inside the nodes instead of the pointers themselves. Also loading from the file was tricky — I had to split each line and convert each piece back to the right type in exactly the right order or it would load wrong values.
+        <p>
+          Sorting the linked list. I used bubble sort but swapped the data inside the
+          nodes instead of the pointers themselves. Also loading from the file was tricky
+          — I had to split each line and convert each piece back to the right type in
+          exactly the right order or it would load wrong values.
+        </p>
+
         <div class="projects-ques">What I'd do differently</div>
-        <pre>
-        Add sorting by name, not just marks
-        Validate inputs better — right now you can save a blank name
-        Add a backup so data isn't lost if the program crashes while saving
-        </pre>
+        <p>
+          Add sorting by name, not just marks. Validate inputs better — right now you
+          can save a blank name. Add a backup so data isn't lost if the program crashes
+          while saving.
         </p>
       </article>
 
       <article class="project-card">
         <h2>To-Do List — Web App</h2>
-        <p>
+
         <div class="projects-ques">What it does</div>
-        A simple to-do list website built with only HTML, CSS and JavaScript. You type a task, hit Add, and it appears on the page. Each task has a Done button that strikes it through and turns it gray, and a Delete button that removes it.
+        <p>
+          A simple to-do list website built with only HTML, CSS and JavaScript. You type
+          a task, hit Add, and it appears on the page. Each task has a Done button that
+          strikes it through and turns it gray, and a Delete button that removes it.
+        </p>
+
         <div class="projects-ques">Why I built it</div>
-        To learn how JavaScript can interact with a webpage. Before this I had only written C, so this was my first time making something visual that actually responds to clicks.
+        <p>
+          To learn how JavaScript can interact with a webpage. Before this I had only
+          written C, so this was my first time making something visual that actually
+          responds to clicks.
+        </p>
+
         <div class="projects-ques">Hardest part</div>
-        Understanding how JavaScript creates HTML elements on the fly. For example addTask() doesn't just show text — it creates an actual element, puts buttons inside it, and adds it to the page without any refresh. That was a new concept coming from C.
+        <p>
+          Understanding how JavaScript creates HTML elements on the fly. For example
+          addTask() doesn't just show text — it creates an actual element, puts buttons
+          inside it, and adds it to the page without any refresh. That was a new concept
+          coming from C.
+        </p>
+
         <div class="projects-ques">What I'd do differently</div>
-        <pre>
-        Add localStorage so tasks don't disappear when you close the tab
-        Add an edit button so you can fix a typo without deleting the whole task
-        </pre>
+        <p>
+          Add localStorage so tasks don't disappear when you close the tab. Add an edit
+          button so you can fix a typo without deleting the whole task.
         </p>
       </article>
 
     </div>
   </section>
 </main>
-<script src="script_darklight.js"></script>
 
+<script src="script_darklight.js"></script>
 </body>
 </html>
