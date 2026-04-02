@@ -23,6 +23,16 @@
 
 <main>
 
+<div class="progress-bar">
+  <div id="progressFill"></div>
+</div>
+
+<div id="resumePrompt" class="resume-prompt hidden">
+  <p>Resume where you left off?</p>
+  <button id="resumeBtn">Yes</button>
+  <button id="dismissBtn">No</button>
+</div>
+
 
 <section class="about-section">
   <div class="about-container">
@@ -85,7 +95,7 @@ At the end of the day, I just want to keep improving bit by bit, enjoy the proce
         <button class="toggle" aria-expanded="false">+</button>
       </div>
       <p>Started learning French!</p>
-      <div class="extra">My school gave us the opportunity to learn a third language, so naturally I chose French! Bonjour.Bonsoir.Au revoir. (truman show reference iykyk)</div>
+      <div class="extra">My school gave us the opportunity to learn a third language, so naturally I chose French! Bonjour!</div>
     </div>
   </div>
 
@@ -131,6 +141,12 @@ At the end of the day, I just want to keep improving bit by bit, enjoy the proce
 </section>
 
 </main>
+
+<script type="module">
+  import { initReadingProgress } from "./progress.js";
+  initReadingProgress();
+</script>
+
 
 <script src="script_about.js"></script>
 <script src="scroll.js"></script>
