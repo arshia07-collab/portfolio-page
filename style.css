@@ -7,9 +7,9 @@
   --bg2:      #0a0a18;
   --bg3:      #12122b;
 
-  --accent1:  #ff4dff;   /* brighter neon pink */
-  --accent2:  #d0a2ff;   /* softer purple */
-  --accent3:  #B886E4;   /* deeper base */
+  --accent1:  #ff4dff;   
+  --accent2:  #d0a2ff;   
+  --accent3:  #B886E4;   
 
   --text:     #f5f3ff;
   --text2:    #b9b4d9;
@@ -139,16 +139,16 @@ body {
   animation: fadeSlideUp 1.5s ease both;
   margin-top:20px;
   margin-bottom:20px;
-  font-family:var(--font-d); /* FIXED */
-  letter-spacing: -0.02em;   /* ADDED */
+  font-family:var(--font-d); 
+  letter-spacing: -0.02em;   
 }
 
 #first-name {
-    color:var(--text); /* FIXED */
+    color:var(--text); 
 }
 
 #last-name {
-    color:var(--accent2); /* FIXED */
+    color:var(--accent2); 
 }
 
 .hero-branch {
@@ -202,7 +202,7 @@ body {
 
 .sec-title {
   color: var(--accent2);
-  font-family: var(--font-d); /* ADDED */
+  font-family: var(--font-d); 
 }
 
 .c-info {
