@@ -49,6 +49,9 @@ class TypedText {
 document.addEventListener("DOMContentLoaded", () => {
   const el = document.getElementById("typing");
 
+  el.setAttribute("aria-live", "polite"); 
+  el.setAttribute("aria-label", "Rotating description");
+
   new TypedText(el, {
     strings: [
       "Occasional Coder...",

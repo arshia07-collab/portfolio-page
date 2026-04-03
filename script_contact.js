@@ -55,6 +55,7 @@ function validateEmail(email) {
 
 function showError(input, message) {
   input.style.borderColor = "red";
+  input.setAttribute("aria-invalid", "true");
 
   const error = input.nextElementSibling;
   error.textContent = message;
@@ -63,6 +64,7 @@ function showError(input, message) {
 
 function clearError(input) {
   input.style.borderColor = "";
+  input.setAttribute("aria-invalid", "false");
 
   const error = input.nextElementSibling;
   error.textContent = "";

@@ -10,6 +10,8 @@ document.addEventListener("DOMContentLoaded", () => {
     root.classList.add("light");
   }
 
+  btn.setAttribute("aria-label", root.classList.contains("light") ? "Switch to dark theme" : "Switch to light theme");
+
   btn.addEventListener("click", () => {
 
     root.classList.toggle("light");
@@ -19,6 +21,7 @@ document.addEventListener("DOMContentLoaded", () => {
       : "dark";
 
     localStorage.setItem("theme", theme);
+    btn.setAttribute("aria-label", theme === "light" ? "Switch to dark theme" : "Switch to light theme");
   });
 
 });

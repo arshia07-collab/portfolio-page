@@ -7,6 +7,13 @@ export function initReadingProgress() {
   const resumeBtn = document.getElementById("resumeBtn");
   const dismissBtn = document.getElementById("dismissBtn");
 
+  progressFill.setAttribute("role", "progressbar");
+  progressFill.setAttribute("aria-valuemin", "0");
+  progressFill.setAttribute("aria-valuemax", "100");
+  progressFill.setAttribute("aria-valuenow", "0");
+  
+
+
   const savedScroll = sessionStorage.getItem("aboutScroll");
 
   if (savedScroll && parseInt(savedScroll) > 100) {
