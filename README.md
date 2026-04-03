@@ -14,7 +14,7 @@ Good luck, have fun!
 
 **Name:** Arshia Aggarwal  
 **Roll Number:** *2025101147*  
-
+**URL:** https://web.iiit.ac.in/~arshia.aggarwal/
 ---
 
 ## 1. Feature Choices and Implementation
@@ -109,8 +109,17 @@ Note I did not use any fade or ease here as the hard instant blink replicates ho
 **W3C PROJECT Page Validation**  
 ![W3C Validation](screenshots/html_project.png)
 
-**Lighthouse Audit**  
+**Lighthouse Audit About**  
 ![Lighthouse](screenshots/audit.png)
+
+**Lighthouse Audit Home**  
+![Lighthouse](screenshots/home_audit.png)
+
+**Lighthouse Audit Contact**  
+![Lighthouse](screenshots/contact_audit.png)
+
+**Lighthouse Audit Project**  
+![Lighthouse](screenshots/project_audit.png)
 
 **WCAG Contrast — Dark Theme**  
 ![WCAG Dark](screenshots/dark.png)
